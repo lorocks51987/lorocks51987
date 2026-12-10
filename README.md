@@ -6,7 +6,7 @@
 
 ## 👋 Olá, eu sou Luiz Henrique!
 
-**Desenvolvedor de Software · Sócio da Shield-ACK · Apoio Educacional & TI na UNIMAR EAD · Estudante de ADS**
+**Desenvolvedor de Software · Sócio da Shield-ACK · Estudante de ADS**
 📍 Marília - SP | Brasil
 
 Construo aplicações web de ponta a ponta e projetos de **visão computacional**, **automação com IA** e **segurança web**. Gosto de tirar a ideia do papel e colocar no ar, seja um site institucional em produção ou um robô goleiro que defende bolas com YOLOv8.
@@ -71,7 +71,7 @@ Fora do código, ensino e movimento a comunidade: sou **co-fundador e co-host do
 ## 💼 Experiência & conquistas
 
 - 🛡️ **Sócio da Shield-ACK**: conhecimento que protege
-- 🏫 **Apoio Educacional e TI na UNIMAR EAD**
+- 🏫 **Apoio Educacional e TI na UNIMAR EAD (2023–2026)**
 - 🎙️ **Co-fundador e co-host do CodeCast**: trajetórias de profissionais de tecnologia
 - 👨‍🏫 **Instrutor em bootcamps e eventos**: HTML, CSS, JavaScript e Python
 - 🥈 **Bootcamp Jovem Programador (UNIMAR)**: 2º lugar
